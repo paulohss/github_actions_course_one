@@ -16,6 +16,9 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ch1_integration/01_03_ci_for_python
 
     steps:
     - uses: actions/checkout@v4
