@@ -12,6 +12,9 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ch2_delivery/02_02_build_publish_a_package
     permissions:
       contents: read
       packages: write
