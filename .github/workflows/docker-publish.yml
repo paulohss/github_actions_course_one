@@ -24,7 +24,7 @@ env:
 
 jobs:
   integration:
-    uses: ./.github/workflows/python-ci-workflow.yml
+    uses: ./.github/workflows/python-app.yml  #ch2_delivery/02_03_build_publish_a_container_image/python-ci-workflow.yml #./.github/workflows/python-ci-workflow.yml #ch2_delivery/02_03_build_publish_a_container_image/python-ci-workflow.yml
     permissions:
       contents: read
       checks: write
